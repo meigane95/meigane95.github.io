@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
 2:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
 3:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"h-dvh w-screen overflow-hidden bg-black","children":["$","iframe",null,{"className":"block h-full w-full border-0","src":"/galgame/seele-galgame-offline-game/index.html","title":"Azure Waters visual novel","allow":"autoplay; fullscreen"}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ytrsNc4yl3iSgC5ZnvpbW"}
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"h-dvh w-screen overflow-hidden bg-black","children":["$","iframe",null,{"className":"block h-full w-full border-0","src":"/galgame/seele-galgame-offline-game/index.html","title":"Azure Waters visual novel","allow":"autoplay; fullscreen"}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"oseBgqQmg-Lr6iKJpEVo3"}
 4:null
