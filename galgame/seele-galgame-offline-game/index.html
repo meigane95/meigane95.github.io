@@ -1,0 +1,142 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN"><!-- Mirrored from event.benghuai.com/ip_product/galgame/2/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 May 2023 19:45:32 GMT --><head>
+<style> 
+</style>
+    <meta content="user-scalable=no" name="viewport" id="viewport">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="Copyright" content="miHoYo">
+    <meta name="Description" content="">
+    <meta name="Keywords" content="">
+    <meta name="format-detection" content="telephone=no"> 
+    <meta name="format-detection" content="email=no"> 
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-status-bar-style" content="black-translucent">
+    <script type="text/javascript" src="resources/js/jquery-1.11.1.min.js"></script> 
+    <script src="resources/js/jweixin-1.0.0.js"></script>
+    <script type="text/javascript" src="resources/js/mihoyo_common_api.js"></script>
+    <script type="text/javascript" src="resources/js/mihoyo_event_api.js"></script>
+	<style>
+	#share-pad {
+		position: fixed;
+		left: 0;
+		bottom: -120px;
+		width: 100%;
+		height: 120px;
+		background: none repeat-x;
+		z-index: 999999;
+	}
+
+	#share-pad div img {
+		height: 80px;
+		width: auto;
+		padding: 10px 10px;
+	}
+</style>
+</head><body onload="LoadFinish()"><div id="share-pad">
+	<div style="margin:10px auto;display:table;height:100px"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" onclick="ShareTo('weixin')"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" onclick="ShareTo('weibo')"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" onclick="ShareTo('tieba')"></div>
+</div><img style="position:fixed;width:50%;height:auto;right:0;top:0;display:none;z-index:9999" id="weixin-hint" class="floating" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+
+    <link href="resources/css/common.css" rel="stylesheet" type="text/css">
+    <link href="resources/css/css3_animation.css" rel="stylesheet" type="text/css">
+    <link href="resources/css/game.css" rel="stylesheet" type="text/css">
+    <link rel="shortcut icon" href="favicon.ico">
+    <title>Azure Waters - Houkai Gakuen 2 Galgame</title>
+    <meta property="og:title" content="Houkai Gakuen 2 Galgame: Azure Waters">
+    <meta name="og:description" content="Seele Minigame">
+    <!-- Unfortunately meta tags require full paths not relative ones -->
+    <meta property="og:image" content="https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/menu/back.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+
+    <table id="loading" style="opacity: 0.51178;"><tbody><tr><td><img src="resources/common/loading.gif"></td></tr></tbody></table>
+    <div class="bottom" id="bottom" style="display: none">
+        <div class="bottom_image"></div>
+    </div>
+    <div class="transition" style="display: none"></div>
+    <div class="media" id="media"></div>
+    <div id="cg_layer" style="display: none"></div>
+    <div class="album" style="display: none">
+        <table class="album_table">
+            <tbody><tr><td>
+                <div class="album_list" id="album_list">
+                    <div style="display:table-cell;vertical-align:middle">
+                        <img src="resources/common/close.png" class="close-btn" onclick="$(&quot;.album&quot;).toggle()">
+                        <table style="color:white; margin:0 auto;width:30%;padding-top:28px">
+                            <tbody><tr>
+                                <td colspan="3"><h3>Nhạc nền</h3></td>
+                            </tr>
+                            <tr>
+                                <td colspan="1"><span class="config-btn config-btn-bgm on" onclick="SelConfig('bgm','on')">Bật</span></td>
+                                <td colspan="1"></td>
+                                <td colspan="1"><span class="config-btn config-btn-bgm" onclick="SelConfig('bgm','off')">Tắt</span></td>
+                            </tr>
+                            <tr>
+                                <td colspan="3"><h3>Tốc độ hiển thị chữ</h3></td>
+                            </tr> 
+                            <tr>
+                                <td colspan="1"><span class="config-btn config-btn-speed" onclick="SelConfig('speed','fast')">Nhanh</span></td>
+                                <td colspan="1"><span class="config-btn config-btn-speed on" onclick="SelConfig('speed','normal')">Bình thường</span></td>
+                                <td colspan="1"><span class="config-btn config-btn-speed" onclick="SelConfig('speed','slow')">Chậm</span></td>
+                            </tr>
+                        </tbody></table>
+                    </div>
+                </div>
+            </td></tr>
+        </tbody></table>
+    </div>
+    <div class="menuscene">
+        <div class="menuscene_fg softblink"></div>
+        <table class="grid_layout">
+            <tbody><tr>
+                <td class="menu_btn_frame">
+                    <div class="menu_btn menu_btn_1" onclick="ToggleWindow('menuscene',0);"></div>
+                </td>
+            </tr>
+            <tr>    
+                <td class="menu_btn_frame">
+                    <div class="menu_btn menu_btn_2" onclick="isStart=0;ToggleWindow('menuscene',0);get_record_submit()"></div>
+                </td>
+            </tr>
+            <tr>
+                <td class="menu_btn_frame">
+                    <div class="menu_btn menu_btn_3" onclick="ToggleWindow('album')"></div>
+                </td>
+            </tr>
+        </tbody></table>
+    </div>
+    <div class="main" id="all"> 
+    <div class="home_btn" style="display: none" onclick="ToggleWindow('backToMenu')"></div>
+    <div class="record" style="display: none">
+    <div class="record_btn" id="record_btn" onclick="add_record()"></div>
+    <div class="read_record_btn" id="read_record_btn" onclick="get_record()"></div>
+    </div>
+
+    <div id="confirm" style="display: none">
+       <div id="confirm_1"></div>
+    </div>
+    <div id="top_layer" style="display: none"></div>
+    <div class="dialog_click"></div>
+    <div class="dialog dialog1 shadow" style="display: none"></div>
+    <div class="dialog dialog0 shadow" style="display: none"></div>
+    <div class="dialog dialog2" style="display: none"></div>
+    <div class="dialog dialog3 shadow" id="notice" onclick="$(&quot;#notice&quot;).fadeOut();$(&quot;#notice&quot;).html(&quot;&quot;)" style="display: none"></div>
+    <div class="dialog config-dialog"></div>
+    <div class="charactor_frame" id="charactor_left"></div>
+    <div class="charactor_frame" id="charactor_center"></div>
+    <div class="charactor_frame" id="charactor_right"></div>
+    </div>
+    <script type="text/javascript" src="resources/js/xmlhttp-emulator.js"></script>
+    <script type="text/javascript" src="resources/js/jquery-json.js"></script> 
+    <script type="text/javascript" src="resources/js/game.js"></script><audio loop="" id="bgm-blackseele">          <source src="./resources/sound/blackseele.ogg" type="audio/ogg">          <source src="./resources/sound/blackseele.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-bronyaandseele">          <source src="./resources/sound/bronyaandseele.ogg" type="audio/ogg">          <source src="./resources/sound/bronyaandseele.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-inthelab">          <source src="./resources/sound/inthelab.ogg" type="audio/ogg">          <source src="./resources/sound/inthelab.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-outthelab">          <source src="./resources/sound/outthelab.ogg" type="audio/ogg">          <source src="./resources/sound/outthelab.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-peace">          <source src="./resources/sound/peace.ogg" type="audio/ogg">          <source src="./resources/sound/peace.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-seelegodie">          <source src="./resources/sound/seelegodie.ogg" type="audio/ogg">          <source src="./resources/sound/seelegodie.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-seelehahaha">          <source src="./resources/sound/seelehahaha.ogg" type="audio/ogg">          <source src="./resources/sound/seelehahaha.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-seelesister">          <source src="./resources/sound/seelesister.ogg" type="audio/ogg">          <source src="./resources/sound/seelesister.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-soundeffectpa">          <source src="./resources/sound/soundeffectpa.ogg" type="audio/ogg">          <source src="./resources/sound/soundeffectpa.mp3" type="audio/mpeg">        </audio><audio loop="" id="bgm-soundeffectzizi">          <source src="./resources/sound/soundeffectzizi.ogg" type="audio/ogg">          <source src="./resources/sound/soundeffectzizi.mp3" type="audio/mpeg">        </audio> 
+    <script type="text/javascript" src="resources/js/xmlhttp.js"></script> 
+    <script type="text/javascript">    
+
+        $(document).ready(function(){
+          LoadFinish();
+        });
+    </script>
+
+
+
+
+
+<script>window.addScore=function(){};window.ShareTo=function(){};window.gotoLink=function(){};</script></body><!-- Mirrored from event.benghuai.com/ip_product/galgame/2/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 May 2023 19:45:48 GMT --></html>
