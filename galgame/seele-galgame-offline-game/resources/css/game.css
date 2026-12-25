@@ -883,4 +883,4 @@ to {background-position:10% 100%;}
 .menu_btn_2::after { content: "Tải tiến độ"; }
 .menu_btn_3::after { content: "Cài đặt"; }
 /* Use locally cleaned artwork only on the title menu. */
-.menuscene { background-image: url("../menu/back-localized.png?v=2"); }
+.menuscene { background-image: url("../menu/back-localized.png?v=3"); }
