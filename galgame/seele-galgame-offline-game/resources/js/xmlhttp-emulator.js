@@ -37,8 +37,8 @@ xmlData = {
         <charactor name="？？？" color="white" id="18" src="18.png"/>
 	</charactors>
     <story title="Mật Thất Biển Ảo">
-        <scene id="0" background="title01.jpg" bgm="no">
-			<cg src="title01.jpg" />
+        <scene id="0" background="Ch%C6%B0%C6%A1ng%200.png" bgm="no">
+			<cg src="Ch%C6%B0%C6%A1ng%200.png" />
 		    <goto goto="1" />
 	    </scene>
         <scene id="1" background="inlab02.jpg" bgm="blackseele">
@@ -77,11 +77,11 @@ xmlData = {
 			<speak chara="17">Chị Bronya, chị đâu rồi?</speak>
 			<goto goto="3"/>
 		 </scene>
-		 <scene id="3" background="title02.jpg" bgm="no">
+		 <scene id="3" background="Ch%C6%B0%C6%A1ng%201.png" bgm="no">
 		    <hide position="left" />
             <hide position="center" />
             <hide position="right" />
-			<cg src="title02.jpg"/>
+			<cg src="Ch%C6%B0%C6%A1ng%201.png"/>
 			<goto goto="4"/>
 		</scene>
 		 <scene id="4" background="outlab01.jpg" bgm="outthelab"> 
@@ -162,11 +162,11 @@ xmlData = {
 			<speak chara="5">Không… Không có gì, chắc hệ thống của Bronya bị năng lượng Honkai làm nhiễu…</speak>
 			<goto goto="5"/>
 		</scene>
-		<scene id="5" background="title03.jpg" bgm="no">
+		<scene id="5" background="Ch%C6%B0%C6%A1ng%202.png" bgm="no">
 		    <hide position="left" />
             <hide position="center" />
             <hide position="right" />
-		    <cg src="title03.jpg"/>
+		    <cg src="Ch%C6%B0%C6%A1ng%202.png"/>
 			<goto goto="6"/>
 		</scene>
 		<scene id="6" background="outlab02.jpg" bgm="outthelab">
@@ -299,11 +299,11 @@ xmlData = {
 			<speak chara="0">Nơi này… không phải chỗ bọn mình vừa đứng lúc nãy.</speak>
 			<goto goto="10"/>
 		</scene>
-		<scene id="10" background="title04.jpg" bgm="no">
+		<scene id="10" background="Ch%C6%B0%C6%A1ng%203.png" bgm="no">
 		    <hide position="left" />
             <hide position="center" />
             <hide position="right" />
-			<cg src="title04.jpg"/>
+			<cg src="Ch%C6%B0%C6%A1ng%203.png"/>
 			<goto goto="11"/>
 		</scene>
 		<scene id="11" background="inlab02.jpg" bgm="bronyaandseele">
@@ -388,11 +388,11 @@ xmlData = {
 		    <speak chara="7">Chị đã ở đâu?</speak>
 			<goto goto="16"/>
 		</scene>
-		<scene id="16" background="title05.jpg" bgm="no">
+		<scene id="16" background="Ch%C6%B0%C6%A1ng%204.png" bgm="no">
 		    <hide position="left" />
             <hide position="center" />
             <hide position="right" />
-			<cg src="title05.jpg"/>
+			<cg src="Ch%C6%B0%C6%A1ng%204.png"/>
 			<goto goto="17"/>
 		</scene>
 		<scene id="17" background="inlab01.jpg" bgm="inthelab">
@@ -453,11 +453,11 @@ xmlData = {
 			<speak chara="4">Được rồi… để em xem nào… tâm điểm của vòng xoáy năng lượng Honkai… nằm ở hướng kia!</speak>
 			<goto goto="18"/>
 		</scene>
-		<scene id="18" background="title06.jpg" bgm="no">
+		<scene id="18" background="Ch%C6%B0%C6%A1ng%20cu%E1%BB%91i.png" bgm="no">
 		    <hide position="left" />
             <hide position="center" />
             <hide position="right" />
-			<cg src="title06.jpg"/>
+			<cg src="Ch%C6%B0%C6%A1ng%20cu%E1%BB%91i.png"/>
 			<goto goto="19"/>
 		</scene>
 		<scene id="19" background="inlab02.jpg" bgm="blackseele">
