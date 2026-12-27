@@ -1,0 +1,548 @@
+{
+  "sourceUrl": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/index.html",
+  "archivedAt": "2026-12-19T18:30:41.124Z",
+  "episode": {
+    "episode": "2",
+    "title": "幻海密室",
+    "scenes": 26,
+    "dialogues": 182,
+    "choices": 0,
+    "endings": 1,
+    "characterFiles": [
+      "0.png",
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png",
+      "5.png",
+      "6.png",
+      "7.png",
+      "8.png",
+      "9.png",
+      "10.png",
+      "11.png",
+      "12.png",
+      "13.png",
+      "14.png",
+      "15.png",
+      "16.png",
+      "17.png",
+      "18.png"
+    ],
+    "backgrounds": [
+      "title01.jpg",
+      "inlab02.jpg",
+      "title02.jpg",
+      "outlab01.jpg",
+      "title03.jpg",
+      "outlab02.jpg",
+      "allblack.jpg",
+      "inlab01.jpg",
+      "title04.jpg",
+      "title05.jpg",
+      "title06.jpg",
+      "kianavsseele.jpg",
+      "end.jpg"
+    ],
+    "cgFiles": [
+      "title01.jpg",
+      "title02.jpg",
+      "title03.jpg",
+      "title04.jpg",
+      "title05.jpg",
+      "title06.jpg",
+      "end.jpg"
+    ],
+    "itemFiles": [],
+    "sounds": [
+      "blackseele",
+      "bronyaandseele",
+      "inthelab",
+      "outthelab",
+      "peace",
+      "seelegodie",
+      "seelehahaha",
+      "seelesister",
+      "soundeffectpa",
+      "soundeffectzizi"
+    ]
+  },
+  "downloaded": [
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/css/common.css",
+      "kind": "asset",
+      "local": "resources/css/common.css",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/css/css3_animation.css",
+      "kind": "asset",
+      "local": "resources/css/css3_animation.css",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/css/game.css",
+      "kind": "asset",
+      "local": "resources/css/game.css",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/favicon.ico",
+      "kind": "interface",
+      "local": "favicon.ico",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/jquery-1.11.1.min.js",
+      "kind": "asset",
+      "local": "resources/js/jquery-1.11.1.min.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/jweixin-1.0.0.js",
+      "kind": "asset",
+      "local": "resources/js/jweixin-1.0.0.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/mihoyo_common_api.js",
+      "kind": "asset",
+      "local": "resources/js/mihoyo_common_api.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/mihoyo_event_api.js",
+      "kind": "asset",
+      "local": "resources/js/mihoyo_event_api.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/xmlhttp-emulator.js",
+      "kind": "asset",
+      "local": "resources/js/xmlhttp-emulator.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/jquery-json.js",
+      "kind": "asset",
+      "local": "resources/js/jquery-json.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/game.js",
+      "kind": "asset",
+      "local": "resources/js/game.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/js/xmlhttp.js",
+      "kind": "asset",
+      "local": "resources/js/xmlhttp.js",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/loading.gif",
+      "kind": "interface",
+      "local": "resources/common/loading.gif",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/close.png",
+      "kind": "interface",
+      "local": "resources/common/close.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/menu/back.jpg",
+      "kind": "interface",
+      "local": "resources/menu/back.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/horizon_hint.png",
+      "kind": "css-asset",
+      "local": "resources/background/horizon_hint.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/home.png",
+      "kind": "interface",
+      "local": "resources/common/home.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/saveload.png",
+      "kind": "interface",
+      "local": "resources/common/saveload.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/menu/fg.png",
+      "kind": "interface",
+      "local": "resources/menu/fg.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/title.png",
+      "kind": "css-asset",
+      "local": "resources/common/title.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/star0.png",
+      "kind": "css-asset",
+      "local": "resources/common/star0.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/star1.png",
+      "kind": "css-asset",
+      "local": "resources/common/star1.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/episode/2.xml",
+      "kind": "asset",
+      "local": "resources/episode/2.xml",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/0.png",
+      "kind": "character",
+      "local": "resources/charactor/0.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/1.png",
+      "kind": "character",
+      "local": "resources/charactor/1.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/2.png",
+      "kind": "character",
+      "local": "resources/charactor/2.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/3.png",
+      "kind": "character",
+      "local": "resources/charactor/3.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/4.png",
+      "kind": "character",
+      "local": "resources/charactor/4.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/5.png",
+      "kind": "character",
+      "local": "resources/charactor/5.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/6.png",
+      "kind": "character",
+      "local": "resources/charactor/6.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/7.png",
+      "kind": "character",
+      "local": "resources/charactor/7.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/8.png",
+      "kind": "character",
+      "local": "resources/charactor/8.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/9.png",
+      "kind": "character",
+      "local": "resources/charactor/9.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/10.png",
+      "kind": "character",
+      "local": "resources/charactor/10.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/11.png",
+      "kind": "character",
+      "local": "resources/charactor/11.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/12.png",
+      "kind": "character",
+      "local": "resources/charactor/12.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/13.png",
+      "kind": "character",
+      "local": "resources/charactor/13.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/14.png",
+      "kind": "character",
+      "local": "resources/charactor/14.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/15.png",
+      "kind": "character",
+      "local": "resources/charactor/15.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/16.png",
+      "kind": "character",
+      "local": "resources/charactor/16.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/17.png",
+      "kind": "character",
+      "local": "resources/charactor/17.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/charactor/18.png",
+      "kind": "character",
+      "local": "resources/charactor/18.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title01.jpg",
+      "kind": "cg",
+      "local": "resources/background/title01.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/inlab02.jpg",
+      "kind": "background",
+      "local": "resources/background/inlab02.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title02.jpg",
+      "kind": "cg",
+      "local": "resources/background/title02.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/outlab01.jpg",
+      "kind": "background",
+      "local": "resources/background/outlab01.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title03.jpg",
+      "kind": "cg",
+      "local": "resources/background/title03.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/outlab02.jpg",
+      "kind": "background",
+      "local": "resources/background/outlab02.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/allblack.jpg",
+      "kind": "background",
+      "local": "resources/background/allblack.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/inlab01.jpg",
+      "kind": "background",
+      "local": "resources/background/inlab01.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title04.jpg",
+      "kind": "cg",
+      "local": "resources/background/title04.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title05.jpg",
+      "kind": "cg",
+      "local": "resources/background/title05.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/title06.jpg",
+      "kind": "cg",
+      "local": "resources/background/title06.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/kianavsseele.jpg",
+      "kind": "background",
+      "local": "resources/background/kianavsseele.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/background/end.jpg",
+      "kind": "cg",
+      "local": "resources/background/end.jpg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/blackseele.ogg",
+      "kind": "audio",
+      "local": "resources/sound/blackseele.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/bronyaandseele.ogg",
+      "kind": "audio",
+      "local": "resources/sound/bronyaandseele.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/inthelab.ogg",
+      "kind": "audio",
+      "local": "resources/sound/inthelab.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/outthelab.ogg",
+      "kind": "audio",
+      "local": "resources/sound/outthelab.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/peace.ogg",
+      "kind": "audio",
+      "local": "resources/sound/peace.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/seelegodie.ogg",
+      "kind": "audio",
+      "local": "resources/sound/seelegodie.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/seelehahaha.ogg",
+      "kind": "audio",
+      "local": "resources/sound/seelehahaha.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/seelesister.ogg",
+      "kind": "audio",
+      "local": "resources/sound/seelesister.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/soundeffectpa.ogg",
+      "kind": "audio",
+      "local": "resources/sound/soundeffectpa.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/sound/soundeffectzizi.ogg",
+      "kind": "audio",
+      "local": "resources/sound/soundeffectzizi.ogg",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/quicksave.png",
+      "kind": "interface",
+      "local": "resources/common/quicksave.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/quickload.png",
+      "kind": "interface",
+      "local": "resources/common/quickload.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/feedback.png",
+      "kind": "interface",
+      "local": "resources/common/feedback.png",
+      "ok": true
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/share.png",
+      "kind": "interface",
+      "local": "resources/common/share.png",
+      "ok": true
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/common/share/images/weixin.png",
+      "kind": "asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/rules.png",
+      "kind": "css-asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/common/share/images/weibo.png",
+      "kind": "asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/menu/back_pad.jpg",
+      "kind": "css-asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/common/share/images/share_text.png",
+      "kind": "asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/common/share/images/tieba.png",
+      "kind": "asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/common/share/images/weixin_hint.png",
+      "kind": "asset",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/intro_comic.png",
+      "kind": "interface",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/intro_game.png",
+      "kind": "interface",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    },
+    {
+      "url": "https://ggz.amaryllisworks.pw/galgame/seele-galgame-offline/resources/common/horizon_hint.png",
+      "kind": "interface",
+      "ok": false,
+      "error": "Error: HTTP 404"
+    }
+  ]
+}
