@@ -910,8 +910,8 @@ to {background-position:10% 100%;}
 .record_btn::after { content: "Lưu nhanh"; }
 .read_record_btn::after { content: "Tải nhanh"; }
 /* ===== KHAI BÁO FONT ===== /
-@font-face { font-family: "FontTen";    src: url("ELEPHNT");  font-display: swap; }
-@font-face { font-family: "FontCaiDat"; src: url("bahnschrift"); font-display: swap; }
+@font-face { font-family: "FontTen";    src: url("ELEPHNT.ttf");  font-display: swap; }
+@font-face { font-family: "FontCaiDat"; src: url("bahnschrift.ttf"); font-display: swap; }
 
 / ===== TÊN NHÂN VẬT ===== /
 .dialog0 .name { font-family: "FontTen", Arial, sans-serif !important; font-size: 28px; }
