@@ -1,3 +1,4 @@
+@font-face { font-family: "MyFont"; src: url("myfont.ttf"); font-display: swap; }
 *{font-size: 24px; margin:0; text-shadow: 3px 3px 3px rgba(0,0,0,0.5);-webkit-tap-highlight-color: rgba(0,0,0,0);}
 td {border: 0px black solid;}
 td {text-align: center;}
@@ -872,15 +873,15 @@ to {background-position:10% 100%;}
 /* Keep the loading veil visual while letting the ready game receive pointer input. */
 #loading { pointer-events: none; }
 .menuscene .menu_btn::before { width: 100%; height: 100%; background: transparent; border-color: transparent; box-shadow: none; }
-.menuscene .menu_btn::after { color: #fff; font-family: Cambria, Georgia, "Times New Roman", serif; letter-spacing: .005em; }
+.menuscene .menu_btn::after { color: #fff; font-family: Cambria, Georgia, "MTO Canun", serif; letter-spacing: .005em; }
 /* Replace the labels baked into the background art with Vietnamese while preserving its artwork and bars. */
 .menu_btn::before { content: ""; position: absolute; z-index: 1; inset: 0; background: transparent; border: 0; box-shadow: none; pointer-events: none; }
 .menu_btn::after { position: absolute; z-index: 2; inset: 0; display: grid; place-items: center; color: #efffff; font-family: Georgia, "Times New Roman", serif; font-size: clamp(16px, 2.1vw, 29px); font-weight: 400; line-height: 1.2; letter-spacing: .025em; text-shadow: 0 0 5px #55dfff, 1px 2px 3px rgba(0, 0, 0, .55); pointer-events: none; }
 .menu_btn_1::after { transform: translateY(4vh); }
 .menu_btn_2::after { transform: translateY(2vh); }
 .menu_btn_3::after { transform: translateY(0); }
-.menu_btn_1::after { content: "Bắt đầu trò chơi"; }
-.menu_btn_2::after { content: "Tải tiến độ"; }
+.menu_btn_1::after { content: "Bắt đầu câu chuyện"; }
+.menu_btn_2::after { content: "Tiếp tục hành trình"; }
 .menu_btn_3::after { content: "Cài đặt"; }
 /* Use locally cleaned artwork only on the title menu. */
 .menuscene { background-image: url("../menu/back-localized.png?v=5"); }
@@ -896,7 +897,7 @@ to {background-position:10% 100%;}
 .menuscene .menu_btn_3 { top: 87.78%; }
 .menuscene .menu_btn_4 { top: 74.39%; }
 .menuscene .menu_btn::after { transform: none; }
-.menu_btn_4::after { content: "Danh sách chương"; }
+.menu_btn_4::after { content: "Danh sách các hồi"; }
 /* Chapter list: same art, bars and lettering as the title menu. */
 #chapters { position: absolute; inset: 0; z-index: 650; background: url("../menu/chapters.jpg?v=1") black center / auto 100% no-repeat; }
 .chapters_list { position: absolute; z-index: 1; left: 50%; top: 46.75%; width: 96.9vh; max-width: 100%; height: 51.02%; transform: translateX(-50%); display: grid; grid-template-rows: repeat(6, 1fr); }
