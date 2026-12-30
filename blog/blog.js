@@ -6,6 +6,7 @@ const q = new URLSearchParams(location.search), here = location.pathname + locat
 const ngay = s => s.split('-').reverse().join('/');
 
 // Thanh mục và menu sổ xuống
+if ($('.ten').getAttribute('href') === here) $('.ten').setAttribute('aria-current', 'page');
 const dong = tru => muc.querySelectorAll('.co-con').forEach(li => { if (li !== tru) { li.classList.remove('mo'); li.firstChild.setAttribute('aria-expanded', 'false'); } });
 for (const m of THANH_MUC) {
   if (!m.con) { muc.append(el('li', {}, el('a', {href: m.toi, 'aria-current': m.toi === here ? 'page' : null}, m.ten))); continue; }
@@ -32,7 +33,7 @@ function danhSach(ds, tieuDe) {
   if (!ds.length) main.append(el('p', {}, 'Mục này chưa có bài viết.'));
 }
 function trang(b, laBai) {
-  document.title = b.ten + ' | Meigane';
+  document.title = b.ten === 'Meigane' ? 'Meigane' : b.ten + ' | Meigane';
   const a = el('article', {class: 'doc'}, el('h1', {}, b.ten));
   if (laBai) a.append(thongTin(b));
   if (b.anh) a.append(el('img', {class: 'bia', src: b.anh, alt: '', width: 800, height: 500}));

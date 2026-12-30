@@ -10,8 +10,8 @@
 <meta property="og:image" content="https://meigane95.github.io/blog/anh/thatkiem.webp">
 <link rel="icon" href="/blog/anh/icon.png?v=2">
 <link rel="stylesheet" href="/blog/font.css?v=1">
-<script src="/blog/bai-viet.js?v=4"></script>
-<link rel="stylesheet" href="/blog/blog.css?v=4">
+<script src="/blog/bai-viet.js?v=5"></script>
+<link rel="stylesheet" href="/blog/blog.css?v=5">
 </head>
 <body>
 <a class="bo-qua" href="#noi-dung">Tới bài viết</a>
@@ -19,6 +19,7 @@
   <a class="banner" href="/" aria-label="Về trang chủ"><img id="banner" width="1920" height="1080" alt="" fetchpriority="high"></a>
   <script>
     // Chọn banner theo mục đang xem (khai trong BANNER, file bai-viet.js)
+    if (new URLSearchParams(location.search).get('trang') === 'gioi-thieu') location.replace('/?trang=meigane'); // địa chỉ cũ
     (() => {
       const q = new URLSearchParams(location.search), b = BAI_VIET.find(b => b.ma === q.get('bai'));
       const n = BANNER[b ? b.muc : q.get('muc') || q.get('trang')] || BANNER.chung, img = document.getElementById('banner');
@@ -28,7 +29,7 @@
 </header>
 <nav id="thanh" aria-label="Các mục">
   <div class="khung">
-    <a class="ten" href="/">Meigane</a>
+    <a class="ten" href="/?trang=meigane">Meigane</a>
     <button id="mo-muc" aria-expanded="false" aria-controls="muc">Các mục</button>
     <ul id="muc"></ul>
   </div>
@@ -37,6 +38,6 @@
   <noscript>Trang này cần bật JavaScript để hiện bài viết.</noscript>
 </main>
 <footer><div class="khung"><span id="tac-gia"></span>Dự án phi thương mại của người hâm mộ. Nhân vật, hình ảnh và cốt truyện © miHoYo.</div></footer>
-<script src="/blog/blog.js?v=2"></script>
+<script src="/blog/blog.js?v=3"></script>
 </body>
 </html>

@@ -20,7 +20,7 @@ const BANNER = {
   chung: { anh: "/blog/anh/banner.webp?v=3", viTri: "0%" },
   hi3: { anh: "/blog/anh/banner-hi3.webp?v=2", viTri: "12%" },
   hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "35%", tacGia: "cici" },
-  "gioi-thieu": { anh: "/blog/anh/banner-gioi-thieu.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
+  meigane: { anh: "/blog/anh/banner-meigane.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
 };
 
 const BAI_VIET = [
@@ -98,8 +98,9 @@ const BAI_VIET = [
 
 // Trang riêng, không nằm trong danh sách bài (địa chỉ /?trang=ma)
 const TRANG = {
-  "gioi-thieu": {
-    ten: "Giới thiệu",
+  // Mở khi bấm chữ "Meigane" trên thanh mục
+  meigane: {
+    ten: "Meigane",
     noiDung: [
       "Đây là nơi tập hợp các visual novel Honkai do Meigane và Suitohomu no Kitsune thực hiện. Tất cả đều đọc được ngay trên trình duyệt, không cần cài đặt.",
       { h: "Thực hiện" },
@@ -125,5 +126,4 @@ const THANH_MUC = [
     { ten: "Halloween Sonata", toi: "/?bai=bronseelehlw" },
     { ten: "Tất cả bài trong mục", toi: "/?muc=hg2" },
   ] },
-  { ten: "Giới thiệu", toi: "/?trang=gioi-thieu" },
 ];
