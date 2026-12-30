@@ -44,7 +44,7 @@ function trang(b, laBai) {
   if (b.anh) a.append(el('img', {class: 'bia', src: b.anh, alt: '', width: 800, height: 500}));
   a.append(...b.noiDung.map(doan));
   if (b.nut) a.append(el('p', {}, el('a', {class: 'nut', href: b.nut.toi}, b.nut.chu)));
-  main.append(a, el('p', {class: 've'}, el('a', {href: '/'}, '← Tất cả bài viết')));
+  main.append(a, el('p', {class: 've'}, el('a', {href: '/'}, '← Trang chủ')));
 }
 
 if (BANNER_DANG_DUNG.tacGia) $('#tac-gia').textContent = `Ảnh banner: ${BANNER_DANG_DUNG.tacGia}. `;

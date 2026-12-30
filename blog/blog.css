@@ -1,5 +1,5 @@
 /* Màu chung của trang */
-:root{--dem:#231833;--dem2:#37284d;--phong:#96277f;--trang:#ffc4ea;--nen:#fbe6ee;--giay:#fffafc;--chu:#261f30;--phu:#655b73;--ke:#ecd3df}
+:root{--dem:#231833;--dem2:#37284d;--phong:#96277f;--trang:#ffc4ea;--nen:#fbe6ee;--giay:#ffe3ee;--chu:#261f30;--phu:#5d5069;--ke:#efbfd4}
 *{box-sizing:border-box;margin:0}
 body{font:400 1rem/1.65 "Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:var(--nen);min-height:100vh;display:flex;flex-direction:column}
 /* Nền chung cho mọi trang: đứng yên khi cuộn. Thay ảnh cùng tên thì tăng ?v= */
@@ -101,7 +101,7 @@ footer{margin-top:auto;background:var(--dem);color:#d3c9df;font-size:.875rem;pad
 
 /* Trang khongKhung: chữ trên một lớp nền nhạt trong mờ, vừa khít chữ, vẫn thấy họa tiết phía sau */
 main.trong{min-height:85vh;background:none;box-shadow:none}
-.loi{max-width:50rem;margin:0 auto;padding:28px 36px;border-radius:6px;background:rgba(255,243,248,.84);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+.loi{max-width:50rem;margin:0 auto;padding:28px 36px;border-radius:6px;background:rgba(255,227,238,.86);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
 .loi p{margin:0 0 1em;text-align:center;text-wrap:pretty;overflow-wrap:anywhere;font-size:clamp(1.0625rem,1.5vw,1.3rem);font-weight:600;line-height:1.75;color:#3a1033}
 .loi p:last-child{margin:0}
 .loi a{color:var(--phong)}
