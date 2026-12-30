@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://meigane95.github.io/blog/anh/thatkiem.webp">
 <link rel="icon" href="/blog/anh/icon.png?v=2">
 <link rel="stylesheet" href="/blog/font.css?v=1">
-<script src="/blog/bai-viet.js?v=3"></script>
+<script src="/blog/bai-viet.js?v=4"></script>
 <link rel="stylesheet" href="/blog/blog.css?v=3">
 </head>
 <body>
@@ -21,7 +21,7 @@
     // Chọn banner theo mục đang xem (khai trong BANNER, file bai-viet.js)
     (() => {
       const q = new URLSearchParams(location.search), b = BAI_VIET.find(b => b.ma === q.get('bai'));
-      const n = BANNER[b ? b.muc : q.get('muc')] || BANNER.chung, img = document.getElementById('banner');
+      const n = BANNER[b ? b.muc : q.get('muc') || q.get('trang')] || BANNER.chung, img = document.getElementById('banner');
       img.style.objectPosition = '50% ' + (n.viTri || '50%'); img.src = n.anh; window.BANNER_DANG_DUNG = n;
     })();
   </script>

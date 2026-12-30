@@ -14,12 +14,13 @@ const CHUYEN_MUC = {
   hg2: "Houkai Gakuen 2",
 };
 
-// Ảnh banner: "chung" cho trang chủ và các trang khác; thêm mã mục để mục đó (và bài trong mục) có banner riêng.
+// Ảnh banner: "chung" cho trang chủ; thêm mã mục (bài trong mục dùng theo) hoặc mã trang trong TRANG để có banner riêng.
 // viTri: phần ảnh được giữ lại theo chiều dọc, 0% = mép trên, 100% = mép dưới. Thay ảnh cùng tên thì tăng ?v=
 const BANNER = {
   chung: { anh: "/blog/anh/banner.webp?v=3", viTri: "0%" },
-  hi3: { anh: "/blog/anh/banner-hi3.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
+  hi3: { anh: "/blog/anh/banner-hi3.webp?v=2", viTri: "12%" },
   hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "35%", tacGia: "cici" },
+  "gioi-thieu": { anh: "/blog/anh/banner-gioi-thieu.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
 };
 
 const BAI_VIET = [
