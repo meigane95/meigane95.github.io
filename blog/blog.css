@@ -1,4 +1,4 @@
-/* Màu lấy từ ảnh banner: trời đêm, lá phong, ánh trăng */
+/* Màu chung của trang */
 :root{--dem:#1c2030;--dem2:#2a3046;--phong:#a8321f;--trang:#f6e7a8;--nen:#edf0f4;--chu:#20242f;--phu:#596173;--ke:#cdd3dd}
 *{box-sizing:border-box;margin:0}
 body{font:400 1rem/1.65 "Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:var(--nen);min-height:100vh;display:flex;flex-direction:column}
@@ -13,7 +13,7 @@ main:focus{outline:none}
 
 /* Banner: tràn hết bề ngang */
 .banner{display:block;background:var(--dem)}
-.banner img{display:block;width:100%;height:clamp(200px,34vw,560px);object-fit:cover;object-position:50% 18%}
+.banner img{display:block;width:100%;height:clamp(180px,38vw,680px);object-fit:cover;object-position:50% 45%}
 
 /* Thanh mục */
 #thanh{position:sticky;top:0;z-index:10;background:var(--dem);color:#fff}
