@@ -23,6 +23,9 @@ const BANNER = {
   meigane: { anh: "/blog/anh/banner-meigane.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
 };
 
+// Các bài hiện ở trang chủ, theo đúng thứ tự này (ghi "ma" của bài). Để trống [] thì hiện tất cả, mới nhất trước.
+const TRANG_CHU = ["thatkiem", "erazero"];
+
 const BAI_VIET = [
   {
     ma: "erazero", ngay: "2026-12-30", muc: "hg2", nhan: "Tiếng Việt",

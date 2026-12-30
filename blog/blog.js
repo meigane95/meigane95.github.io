@@ -54,5 +54,5 @@ if (bai) trang(bai, true);
 else if (rieng) trang(rieng, false);
 else if (m && Object.hasOwn(CHUYEN_MUC, m)) { document.title = CHUYEN_MUC[m] + ' | Meigane'; danhSach(ds.filter(b => b.muc === m), CHUYEN_MUC[m]); }
 else if (q.has('bai') || q.has('trang') || m) trang({ten: 'Không tìm thấy trang này', noiDung: ['Đường dẫn có thể đã đổi hoặc bài viết đã được gỡ.']}, false);
-else danhSach(ds);
+else danhSach(TRANG_CHU.length ? TRANG_CHU.map(ma => ds.find(b => b.ma === ma)).filter(Boolean) : ds);
 })();
