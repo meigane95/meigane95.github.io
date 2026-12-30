@@ -122,9 +122,13 @@ const THANH_MUC = [
     { ten: "Tất cả bài trong mục", toi: "/?muc=hi3" },
   ] },
   { ten: "Houkai Gakuen 2", con: [
-    { ten: "Era ZERO", toi: "/?bai=erazero" },
-    { ten: "Mật Thất Biển Ảo", toi: "/?bai=azurewaters" },
-    { ten: "Halloween Sonata", toi: "/?bai=bronseelehlw" },
+    { ten: "Visual Novel", con: [
+      { ten: "Era ZERO", toi: "/?bai=erazero" },
+    ] },
+    { ten: "Suitohomu no Kitsune", con: [
+      { ten: "Mật Thất Biển Ảo", toi: "/?bai=azurewaters" },
+      { ten: "Halloween Sonata", toi: "/?bai=bronseelehlw" },
+    ] },
     { ten: "Tất cả bài trong mục", toi: "/?muc=hg2" },
   ] },
 ];

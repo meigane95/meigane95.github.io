@@ -40,6 +40,8 @@ main:focus{outline:none}
 /* Cấp hai: mở sang bên phải */
 .co-con .co-con>ul{left:100%;top:0;border-left:1px solid rgba(255,255,255,.16)}
 @media (min-width:761px){#muc .co-con li button{display:flex;justify-content:space-between;align-items:center;gap:20px}.co-con .co-con>button::after,.co-con .co-con.mo>button::after{transform:rotate(-45deg);margin:0}}
+/* Màn hình hẹp: mục cuối mở sang trái để không tràn */
+@media (min-width:761px) and (max-width:960px){#muc>li:last-child .co-con>ul{left:auto;right:100%}}
 #mo-muc{display:none}
 @media (hover:hover) and (min-width:761px){.co-con:hover>ul{display:block}}
 
