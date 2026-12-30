@@ -27,16 +27,19 @@ main:focus{outline:none}
 #muc{display:flex}
 #muc a,#muc button{display:block;width:100%;padding:14px 16px;font:inherit;font-weight:600;font-size:.95rem;line-height:1.5;color:#fff;background:none;border:0;text-align:left;text-decoration:none;cursor:pointer;white-space:nowrap}
 #muc a:hover,#muc button:hover,.co-con.mo>button{background:var(--dem2)}
-#muc>li>[aria-current],#muc .dang-xem{box-shadow:inset 0 -3px var(--trang)}
+#muc>li>[aria-current],#muc>li>.dang-xem{box-shadow:inset 0 -3px var(--trang)}
 .co-con{position:relative}
 .co-con>button::after{content:"";display:inline-block;width:.45em;height:.45em;margin-left:.6em;border:solid;border-width:0 2px 2px 0;transform:translateY(-.2em) rotate(45deg)}
 .co-con.mo>button::after{transform:translateY(.05em) rotate(225deg)}
 .co-con>ul{display:none;position:absolute;left:0;top:100%;min-width:100%;background:var(--dem2);box-shadow:0 10px 24px rgba(35,24,51,.35)}
 .co-con.mo>ul{display:block}
-#muc .co-con li a{font-weight:400;padding:11px 16px}
-#muc .co-con li a:hover{background:var(--phong)}
-#muc .co-con [aria-current]{color:var(--trang)}
-#muc .co-con li:last-child{border-top:1px solid rgba(255,255,255,.16)}
+#muc .co-con li a,#muc .co-con li button{font-weight:400;padding:11px 16px}
+#muc .co-con li a:hover,#muc .co-con li button:hover,.co-con .co-con.mo>button{background:var(--phong)}
+#muc .co-con [aria-current],#muc .co-con li .dang-xem{color:var(--trang)}
+#muc>.co-con>ul>li:last-child{border-top:1px solid rgba(255,255,255,.16)}
+/* Cấp hai: mở sang bên phải */
+.co-con .co-con>ul{left:100%;top:0;border-left:1px solid rgba(255,255,255,.16)}
+@media (min-width:761px){#muc .co-con li button{display:flex;justify-content:space-between;align-items:center;gap:20px}.co-con .co-con>button::after,.co-con .co-con.mo>button::after{transform:rotate(-45deg);margin:0}}
 #mo-muc{display:none}
 @media (hover:hover) and (min-width:761px){.co-con:hover>ul{display:block}}
 
@@ -81,8 +84,10 @@ footer{background:var(--dem);color:#d3c9df;font-size:.875rem;padding:24px 0}
   #muc{display:none;flex-direction:column;width:calc(100% + 32px);margin:0 -16px;max-height:70vh;overflow-y:auto}
   .mo>.khung>#muc{display:flex}
   .co-con>ul{position:static;box-shadow:none}
-  #muc .co-con li a{padding-left:32px}
-  #muc>li>[aria-current],#muc .dang-xem{box-shadow:inset 3px 0 var(--trang)}
+  #muc .co-con li a,#muc .co-con li button{padding-left:32px}
+  #muc .co-con .co-con li a{padding-left:48px}
+  .co-con .co-con>ul{border-left:0}
+  #muc>li>[aria-current],#muc>li>.dang-xem{box-shadow:inset 3px 0 var(--trang)}
   main.khung{width:calc(100% - 20px);margin:16px auto;padding:20px 14px 28px}
   .bai{grid-template-columns:38% minmax(0,1fr);gap:14px;align-items:start;padding:18px 0}
   .bai img{aspect-ratio:1}

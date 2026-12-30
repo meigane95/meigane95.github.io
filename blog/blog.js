@@ -7,14 +7,16 @@ const ngay = s => s.split('-').reverse().join('/');
 
 // Thanh mục và menu sổ xuống
 if ($('.ten').getAttribute('href') === here) $('.ten').setAttribute('aria-current', 'page');
-const dong = tru => muc.querySelectorAll('.co-con').forEach(li => { if (li !== tru) { li.classList.remove('mo'); li.firstChild.setAttribute('aria-expanded', 'false'); } });
-for (const m of THANH_MUC) {
-  if (!m.con) { muc.append(el('li', {}, el('a', {href: m.toi, 'aria-current': m.toi === here ? 'page' : null}, m.ten))); continue; }
-  const nut = el('button', {'aria-expanded': 'false', class: m.con.some(c => c.toi === here) ? 'dang-xem' : null}, m.ten);
-  const li = el('li', {class: 'co-con'}, nut, el('ul', {}, ...m.con.map(c => el('li', {}, el('a', {href: c.toi, 'aria-current': c.toi === here ? 'page' : null}, c.ten)))));
+const dong = tru => muc.querySelectorAll('.co-con').forEach(li => { if (!tru || !li.contains(tru)) { li.classList.remove('mo'); li.firstChild.setAttribute('aria-expanded', 'false'); } });
+const dangXem = m => m.con ? m.con.some(dangXem) : m.toi === here;
+function mucCon(m) {
+  if (!m.con) return el('li', {}, el('a', {href: m.toi, 'aria-current': m.toi === here ? 'page' : null}, m.ten));
+  const nut = el('button', {'aria-expanded': 'false', class: dangXem(m) ? 'dang-xem' : null}, m.ten);
+  const li = el('li', {class: 'co-con'}, nut, el('ul', {}, ...m.con.map(mucCon)));
   nut.onclick = () => { dong(li); nut.setAttribute('aria-expanded', li.classList.toggle('mo')); };
-  muc.append(li);
+  return li;
 }
+muc.append(...THANH_MUC.map(mucCon));
 nutMuc.onclick = () => nutMuc.setAttribute('aria-expanded', $('#thanh').classList.toggle('mo'));
 document.addEventListener('click', e => { if (!e.target.closest('.co-con')) dong(); });
 document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; const li = muc.querySelector('.co-con.mo'); dong(); li?.firstChild.focus(); });

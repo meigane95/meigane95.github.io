@@ -110,13 +110,15 @@ const TRANG = {
   },
 };
 
-// Thanh mục. Có "con" thì thành mục sổ xuống. toi: "/" | "/?bai=ma" | "/?muc=ma" | "/?trang=ma" | link ngoài
+// Thanh mục. Có "con" thì thành mục sổ xuống, trong "con" có thể có "con" nữa. toi: "/" | "/?bai=ma" | "/?muc=ma" | "/?trang=ma" | link ngoài
 const THANH_MUC = [
   { ten: "Trang chủ", toi: "/" },
   { ten: "Honkai Impact 3rd", con: [
-    { ten: "Thần Châu Chiết Kiếm Lục", toi: "/?bai=thatkiem" },
-    { ten: "Anti-Entropy", toi: "/?bai=antientropy" },
-    { ten: "Durandal", toi: "/?bai=durandal" },
+    { ten: "Visual Novel", con: [
+      { ten: "Thần Châu Chiết Kiếm Lục", toi: "/?bai=thatkiem" },
+      { ten: "Anti-Entropy", toi: "/?bai=antientropy" },
+      { ten: "Durandal", toi: "/?bai=durandal" },
+    ] },
     { ten: "Tất cả bài trong mục", toi: "/?muc=hi3" },
   ] },
   { ten: "Houkai Gakuen 2", con: [
