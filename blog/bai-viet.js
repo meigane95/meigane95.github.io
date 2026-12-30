@@ -101,7 +101,7 @@ const TRANG = {
   // Mở khi bấm chữ "Meigane" trên thanh mục
   meigane: {
     ten: "Meigane",
-    khongKhung: true, // chữ nằm thẳng trên ảnh nền, không có khung trắng và tiêu đề
+    khongKhung: true, // chữ nằm trên lớp nền nhạt trong mờ, không có khung trắng và tiêu đề
     noiDung: [
       "Xin chào các bạn, mình lập ra trang này là để lưu giữ lại nội dung về những tựa game mình yêu thích, cũng là chỗ mình lưu những nội dung do mình viết. Mình rất vui nếu nó có thể giúp được các bạn.",
       // Địa chỉ web và email trong bài tự thành liên kết bấm được
