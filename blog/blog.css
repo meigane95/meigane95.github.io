@@ -91,3 +91,6 @@ footer{background:var(--dem);color:#d3c9df;font-size:.875rem;padding:24px 0}
   .tom-tat{font-size:.9rem;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Trang không có nội dung: bỏ khung, chỉ hiện ảnh nền */
+main.trong{min-height:85vh;background:none;box-shadow:none}

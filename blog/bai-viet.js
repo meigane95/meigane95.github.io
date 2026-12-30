@@ -101,13 +101,7 @@ const TRANG = {
   // Mở khi bấm chữ "Meigane" trên thanh mục
   meigane: {
     ten: "Meigane",
-    noiDung: [
-      "Đây là nơi tập hợp các visual novel Honkai do Meigane và Suitohomu no Kitsune thực hiện. Tất cả đều đọc được ngay trên trình duyệt, không cần cài đặt.",
-      { h: "Thực hiện" },
-      "Biên tập giao diện: Meigane. Chuyển ngữ: Suitohomu no Kitsune.",
-      { h: "Bản quyền" },
-      "Nhân vật, hình ảnh, âm thanh và cốt truyện thuộc về miHoYo. Đây là dự án phi thương mại của người hâm mộ.",
-    ],
+    noiDung: [], // để trống thì trang chỉ hiện ảnh nền
   },
 };
 
