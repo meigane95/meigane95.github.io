@@ -19,7 +19,7 @@ const CHUYEN_MUC = {
 const BANNER = {
   chung: { anh: "/blog/anh/banner.webp?v=3", viTri: "0%" },
   hi3: { anh: "/blog/anh/banner-hi3.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
-  hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "72%", tacGia: "cici" },
+  hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "35%", tacGia: "cici" },
 };
 
 const BAI_VIET = [
