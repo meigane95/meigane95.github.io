@@ -95,3 +95,6 @@ footer{background:var(--dem);color:#d3c9df;font-size:.875rem;padding:24px 0}
 /* Trang khongKhung: chữ nằm thẳng trên ảnh nền, viền sáng quanh chữ để dễ đọc */
 main.trong{min-height:85vh;background:none;box-shadow:none}
 main.trong p{max-width:34em;margin:0 auto 1em;text-align:center;text-wrap:pretty;font-size:clamp(1.15rem,1.9vw,1.6rem);font-weight:700;line-height:1.75;color:#4a1240;-webkit-text-stroke:8px #fff5f9;paint-order:stroke fill;stroke-linejoin:round;text-shadow:0 0 14px #fff5f9,0 0 28px #fff5f9}
+main.trong p{overflow-wrap:anywhere}
+main.trong a{color:var(--phong);text-decoration:none}
+main.trong a:hover{color:#4a1240}

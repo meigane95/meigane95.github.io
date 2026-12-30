@@ -20,7 +20,9 @@ document.addEventListener('click', e => { if (!e.target.closest('.co-con')) dong
 document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; const li = muc.querySelector('.co-con.mo'); dong(); li?.firstChild.focus(); });
 
 const thongTin = b => el('p', {class: 'thong-tin'}, el('time', {datetime: b.ngay}, ngay(b.ngay)), el('a', {href: '/?muc=' + b.muc}, CHUYEN_MUC[b.muc] || b.muc), ...(b.nhan ? [el('span', {}, b.nhan)] : []));
-const doan = d => typeof d === 'string' ? el('p', {}, d) : d.h ? el('h2', {}, d.h) : el('figure', {}, el('img', {src: d.anh, alt: d.chu || '', loading: 'lazy'}), ...(d.chu ? [el('figcaption', {}, d.chu)] : []));
+// Tách địa chỉ web và email trong đoạn văn thành liên kết
+const chu = s => s.split(/(https?:\/\/[^\s,]+[^\s,.;:!?)]|[\w.+-]+@[\w-]+(?:\.[\w-]+)+)/).map((t, i) => i % 2 ? el('a', {href: t.startsWith('http') ? t : 'mailto:' + t}, ...t.split(/(?<=[^/:]\/)(?=.)/).flatMap((p, k) => k ? [el('wbr'), p] : [p])) : t);
+const doan = d => typeof d === 'string' ? el('p', {}, ...chu(d)) : d.h ? el('h2', {}, d.h) : el('figure', {}, el('img', {src: d.anh, alt: d.chu || '', loading: 'lazy'}), ...(d.chu ? [el('figcaption', {}, d.chu)] : []));
 
 function danhSach(ds, tieuDe) {
   main.append(el('h1', {class: tieuDe ? 'tieu-de' : 'an'}, tieuDe || 'Bài viết mới'));
