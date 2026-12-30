@@ -1,7 +1,9 @@
 /* Màu chung của trang */
-:root{--dem:#231833;--dem2:#37284d;--phong:#96277f;--trang:#ffc4ea;--nen:#f2eff6;--chu:#261f30;--phu:#655b73;--ke:#d6cee0}
+:root{--dem:#231833;--dem2:#37284d;--phong:#96277f;--trang:#ffc4ea;--nen:#fbe6ee;--giay:#fffafc;--chu:#261f30;--phu:#655b73;--ke:#ecd3df}
 *{box-sizing:border-box;margin:0}
 body{font:400 1rem/1.65 "Be Vietnam Pro",system-ui,sans-serif;color:var(--chu);background:var(--nen);min-height:100vh;display:flex;flex-direction:column}
+/* Nền chung cho mọi trang: đứng yên khi cuộn. Thay ảnh cùng tên thì tăng ?v= */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(anh/nen.webp?v=1) center/cover}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:3px solid var(--phong);outline-offset:3px}
 #thanh a:focus-visible,#thanh button:focus-visible{outline-color:var(--trang);outline-offset:-3px}
@@ -37,7 +39,7 @@ main:focus{outline:none}
 @media (hover:hover) and (min-width:761px){.co-con:hover>ul{display:block}}
 
 /* Danh sách bài */
-main.khung{flex:1;padding-top:40px;padding-bottom:64px}
+main.khung{flex:1;width:calc(100% - 48px);margin:36px auto;padding:40px 44px 48px;background:var(--giay);border-radius:6px;box-shadow:0 6px 28px rgba(90,35,75,.16)}
 .tieu-de{font-size:1.9rem;line-height:1.25;font-weight:800;margin-bottom:28px}
 .bai{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--ke)}
 .an+.bai,.tieu-de+.bai{border-top:0;padding-top:0}
@@ -79,7 +81,7 @@ footer{background:var(--dem);color:#d3c9df;font-size:.875rem;padding:24px 0}
   .co-con>ul{position:static;box-shadow:none}
   #muc .co-con li a{padding-left:32px}
   #muc>li>[aria-current],#muc .dang-xem{box-shadow:inset 3px 0 var(--trang)}
-  main.khung{padding-top:24px;padding-bottom:48px}
+  main.khung{width:calc(100% - 20px);margin:16px auto;padding:20px 14px 28px}
   .bai{grid-template-columns:38% minmax(0,1fr);gap:14px;align-items:start;padding:18px 0}
   .bai img{aspect-ratio:1}
   .bai h2{font-size:1.1rem}
