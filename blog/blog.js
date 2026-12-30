@@ -34,7 +34,7 @@ function danhSach(ds, tieuDe) {
 }
 function trang(b, laBai) {
   document.title = b.ten === 'Meigane' ? 'Meigane' : b.ten + ' | Meigane';
-  if (!b.noiDung.length) { main.classList.add('trong'); main.append(el('h1', {class: 'an'}, b.ten)); return; }
+  if (b.khongKhung) { main.classList.add('trong'); main.append(el('h1', {class: 'an'}, b.ten), ...b.noiDung.map(doan)); return; }
   const a = el('article', {class: 'doc'}, el('h1', {}, b.ten));
   if (laBai) a.append(thongTin(b));
   if (b.anh) a.append(el('img', {class: 'bia', src: b.anh, alt: '', width: 800, height: 500}));
