@@ -14,6 +14,14 @@ const CHUYEN_MUC = {
   hg2: "Houkai Gakuen 2",
 };
 
+// Ảnh banner: "chung" cho trang chủ và các trang khác; thêm mã mục để mục đó (và bài trong mục) có banner riêng.
+// viTri: phần ảnh được giữ lại theo chiều dọc, 0% = mép trên, 100% = mép dưới. Thay ảnh cùng tên thì tăng ?v=
+const BANNER = {
+  chung: { anh: "/blog/anh/banner.webp?v=3", viTri: "0%" },
+  hi3: { anh: "/blog/anh/banner-hi3.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
+  hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "72%", tacGia: "cici" },
+};
+
 const BAI_VIET = [
   {
     ma: "erazero", ngay: "2026-12-30", muc: "hg2", nhan: "Tiếng Việt",

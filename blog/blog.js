@@ -41,6 +41,7 @@ function trang(b, laBai) {
   main.append(a, el('p', {class: 've'}, el('a', {href: '/'}, '← Tất cả bài viết')));
 }
 
+if (BANNER_DANG_DUNG.tacGia) $('#tac-gia').textContent = `Ảnh banner: ${BANNER_DANG_DUNG.tacGia}. `;
 const ds = [...BAI_VIET].sort((a, b) => b.ngay.localeCompare(a.ngay));
 const bai = ds.find(b => b.ma === q.get('bai')), rieng = Object.hasOwn(TRANG, q.get('trang') || '') && TRANG[q.get('trang')], m = q.get('muc');
 if (bai) trang(bai, true);
