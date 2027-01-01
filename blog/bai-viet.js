@@ -18,7 +18,7 @@ const CHUYEN_MUC = {
 // viTri: phần ảnh được giữ lại theo chiều dọc, 0% = mép trên, 100% = mép dưới. Thay ảnh cùng tên thì tăng ?v=
 const BANNER = {
   chung: { anh: "/blog/anh/banner.webp?v=3", viTri: "0%" },
-  hi3: { anh: "/blog/anh/banner-hi3.webp?v=2", viTri: "5%" },
+  hi3: { anh: "/blog/anh/banner-hi3.webp?v=2", viTri: "10%" },
   hg2: { anh: "/blog/anh/banner-hg2.webp?v=1", viTri: "30%", tacGia: "cici" },
   meigane: { anh: "/blog/anh/banner-meigane.webp?v=1", viTri: "0%", tacGia: "ai xiao meng" },
 };
