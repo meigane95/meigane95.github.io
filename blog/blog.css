@@ -15,7 +15,7 @@ main:focus{outline:none}
 
 /* Banner: tràn hết bề ngang */
 .banner{display:block;background:var(--dem)}
-.banner img{display:block;width:100%;height:clamp(180px,38vw,680px);object-fit:cover;object-position:50% 0}
+.banner img{display:block;width:100%;height:clamp(120px,19vw,340px);object-fit:cover;object-position:50% 0}
 
 /* Thanh mục */
 #thanh{position:sticky;top:0;z-index:10;background:var(--dem);color:#fff}
