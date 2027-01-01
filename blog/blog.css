@@ -74,7 +74,6 @@ figcaption{font-size:.875rem;color:var(--phu);margin-top:8px}
 .nut{display:inline-block;margin-top:10px;padding:12px 24px;background:var(--phong);color:#fff;font-weight:600;text-decoration:none;border-radius:4px}
 .nut:hover{background:#771b64}
 .ve{margin-top:40px}
-footer{margin-top:auto;background:var(--dem);color:#d3c9df;font-size:.875rem;padding:24px 0}
 
 @media (max-width:760px){
   .khung{padding:0 16px}
